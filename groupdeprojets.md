@@ -1,0 +1,1 @@
+regroupement de projet : absence( avec le projet jour feriers, CP, RTT, ...)
